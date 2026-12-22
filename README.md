@@ -60,12 +60,12 @@
 
 ## 安装
 
-插件已经位于本工作区 `D:\DTest\lumio\plugin\dsh-codex-crew`。三种安装方式任选：
+插件源码在 GitHub：[OwOtao/dsh-codex-crew](https://github.com/OwOtao/dsh-codex-crew)。任选一种方式：
 
-1. **插件管理页**：DSH → 设置 → **插件** → **添加插件** → 选择本地目录 `D:\DTest\lumio\plugin\dsh-codex-crew`。
-2. **plugin_manager 工具**（本次开发使用的就是它）：`action: install_bundle`，`target` 为该目录的绝对路径。
-3. **从 GitHub**：`dsh plugin --profile <你的 profile> add github:OwOtao/dsh-codex-crew`。
-4. 发布到 npm 后：`dsh plugin --profile <你的 profile> add dsh-codex-crew`。
+1. **从 GitHub（推荐）**：`dsh plugin --profile <你的 profile> add github:OwOtao/dsh-codex-crew`
+2. **插件管理页**：DSH → 设置 → **插件** → **添加插件** → 选择本地目录（先 `git clone https://github.com/OwOtao/dsh-codex-crew.git`）。
+3. **plugin_manager 工具**：`action: install_bundle`，`target` 为插件目录的绝对路径。
+4. **发布到 npm 后**：`dsh plugin --profile <你的 profile> add dsh-codex-crew`。
 
 安装后 DSH 会向 profile 的 `cordis.patch.yml` 写入同名覆盖行（`id: codex-crew`），本地目录安装是链接（改动源码后对行执行一次 `set_plugin enabled:true` 触发重载即可，不必重装）。本插件是 **Host-only**：没有 Client 脚本、没有设置页，能力通过 5 个工具 + 一段运行时提示进入会话。
 
