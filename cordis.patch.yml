@@ -1,0 +1,28 @@
+# dsh-codex-crew bundle patch.
+#
+# One Host-only plugin row is inserted. All tunables have defaults in
+# src/config.js, so no config block is declared here and a profile-level
+# override merges cleanly. To change behaviour add this to the profile's
+# cordis.patch.yml (same row id):
+#
+#   - id: codex-crew
+#     config:
+#       sandbox: workspace-write
+#       idleTimeoutMinutes: 10
+#       maxDurationMinutes: 120
+#
+# The plugin registers only agent tools + a small runtime hint; it has no
+# Client half, no dependency install step, and no build output.
+- insert:
+    - id: codex-crew
+      name: dsh-codex-crew
+      config:
+        codexPath: codex            # 或绝对路径，如 C:\Users\me\AppData\Roaming\npm\codex.cmd
+        model: ""                   # 可选：-m <model>；空 = 用 Codex 自己的默认模型
+        sandbox: danger-full-access    # read-only | workspace-write | danger-full-access（仅新会话）
+        idleTimeoutMinutes: 10      # 连续无 stdout/stderr 输出的上限 → 杀进程树（可续接）
+        maxDurationMinutes: 120     # 单次运行总时长上限 → 杀进程树（可续接）
+        maxEvents: 120              # 每个 attempt 保留的时间线条数
+        cwd: ""                     # 强制 Codex 工作目录；空 = 当前会话工作目录
+        dataDir: ""                 # 任务板 JSON 目录；空 = $DSH_HOME/codex-crew
+        guidance: true              # 是否注入运行时流程提示

@@ -1,0 +1,47 @@
+{
+  "name": "dsh-codex-crew",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 插件：把复杂目标拆解成带验收标准的任务，委派给 Codex CLI 执行，支持续接同一 Codex 会话返工，并由主会话 manager 逐条核验后给出通过 / 返工 / 拒绝的审核结论。Decompose a goal into reviewable tasks, delegate them to Codex CLI, resume the same CLI thread for rework, and let the main manager review the result.",
+  "license": "MIT",
+  "private": true,
+  "author": "OwOtao",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OwOtao/dsh-codex-crew.git"
+  },
+  "homepage": "https://github.com/OwOtao/dsh-codex-crew#readme",
+  "bugs": "https://github.com/OwOtao/dsh-codex-crew/issues",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "scripts",
+    "README.md",
+    "UPGRADE.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:e2e": "node --test --test-name-pattern \"@e2e\" test/e2e.codex.test.mjs",
+    "selfcheck": "node scripts/selfcheck.mjs"
+  }
+}

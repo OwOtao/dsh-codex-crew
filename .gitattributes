@@ -1,0 +1,8 @@
+# Keep text files LF on every platform so the plugin loads identically on
+# Windows, macOS and Linux.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.zip binary

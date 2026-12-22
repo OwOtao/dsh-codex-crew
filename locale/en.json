@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Codex crew task orchestration",
+    "description": "Breaks a complex goal into tasks with dependencies and verifiable acceptance criteria (codex_plan), delegates one ready task at a time to the Codex CLI (codex_dispatch), and resumes the same Codex thread with the manager's feedback when a task is sent back for rework or retried after a failure. The main manager verifies the actual changes itself and records a per-criterion quality verdict through codex_review: pass, rework or reject. codex_status shows the board and run timeline; codex_doctor checks DSH host APIs and the Codex CLI after an upgrade. Codex runs with your locally authenticated CLI configuration; board data is stored as JSON under the DSH home directory in codex-crew."
+  }
+}

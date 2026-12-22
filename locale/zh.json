@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Codex 任务编排（拆解 · 委派 · 续接 · 审核）",
+    "description": "把复杂目标拆解成带依赖与可核验验收标准的任务（codex_plan），逐个委派给 Codex CLI 执行（codex_dispatch）；审核要返工或执行失败重试时，续接同一个 Codex 会话（codex exec resume）并自动带上 manager 的反馈；最终由主会话 manager 自己核验实际改动，通过 codex_review 逐条给出 pass / rework / reject 的质量结论。codex_status 查看任务板与执行时间线，codex_doctor 在 DSH 升级后自检宿主 API 与 Codex CLI。Codex 使用你本机已登录的 CLI 配置运行；任务板以 JSON 保存在 DSH 主目录的 codex-crew 目录下。"
+  }
+}
