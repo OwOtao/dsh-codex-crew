@@ -3,8 +3,15 @@
   "version": "0.1.0",
   "description": "DeepSeek Harness 插件：把复杂目标拆解成带验收标准的任务，委派给 Codex CLI 执行，支持续接同一 Codex 会话返工，并由主会话 manager 逐条核验后给出通过 / 返工 / 拒绝的审核结论。Decompose a goal into reviewable tasks, delegate them to Codex CLI, resume the same CLI thread for rework, and let the main manager review the result.",
   "license": "MIT",
-  "private": true,
   "author": "OwOtao",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "codex",
+    "codex-cli",
+    "task-orchestration"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/OwOtao/dsh-codex-crew.git"
